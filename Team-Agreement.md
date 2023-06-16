@@ -6,26 +6,26 @@
 
 ## Cooperation Plan
 
-* Each member responds to the following questions:
+** Each member responds to the following questions **
 
 1. What are the key strengths of each person on the team?
 
   *  Alexander E. - Public Speaking & Curiosity
-  *  Emilio - Public speech, presentation, communications.
+  *  Emilio C. - Public speech, presentation, communications.
   *  Marco A. - Coding experience, team workflow
-  *  Ademola Olatunbosun - Growth mindset ( trying to do whatever the team needed of me to get the job done)
+  *  Ademola O. - Growth mindset ( trying to do whatever the team needed of me to get the job done)
 
 2. How can you best utilize these strengths in the execution of your project?
 
   *  Alexander E. - I can use my public speaking to help my team present their subjects effectively, I can use my curiosity to explore new tools and techniques to attack the target with.
-  *  Emilio - Repetition and revision of content will lead to a stellar outward presentation
+  *  Emilio C. - Repetition and revision of content will lead to a stellar outward presentation
   *  Marco A. - I can contribute technical expertise, overview best coding practices to deliver readable and elegant code
   *  Ademola O. - With a growth mindset and Leadership skills, I can help the team get the job done and we all can grow as a team.
 
 3. In which professional competencies do you each want to develop greater strength?
 
   *  Alexander E. - Focus, which with my curiosity does prove to be a struggle. I both love and hate Wikipedia.
-  *  Emilio - Technical skills
+  *  Emilio C. - Technical skills
   *  Marco A. -  Collaboration
   *  Ademola 0. - Growth Mindset and Leadership proficiency
 
