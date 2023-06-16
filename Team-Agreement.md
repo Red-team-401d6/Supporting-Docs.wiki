@@ -1,65 +1,65 @@
-# Team Members
+## Team Members
 * Marco Aliaga
 * Ademola Olatunbosun
 * Jesus Christian Emilio Vasquez-Ceja
 * Alexander Echols
 
-Cooperation Plan
-Each member responds to the following questions:
+## Cooperation Plan
+
+* Each member responds to the following questions:
+
+1. What are the key strengths of each person on the team?
+
+  *  Alexander E. - Public speaking & Curiosity
+  *  Emilio - Public speech, presentation, communications.
+  *  Marco A. - Coding experience, team workflow
+  *  Ademola Olatunbosun - Growth mindset ( trying to do whatever the team needed of me to get the job done)
+
+2. How can you best utilize these strengths in the execution of your project?
+
+  *  Alexander E. - I can use my public speaking to help my team present their subjects effectively, I can use my curiosity to explore new tools and techniques to attack the target with.
+  *  Emilio - Repetition and revision of content will lead to stellar outward presentation
+  *  Marco A. - I can contribute technical expertise, overview best coding practices to deliver readable and elegant code
+  *  Ademola O. - With growth mindset and Leadership skills, I can help the team get the job done and we all can grow as a team.
+
+3. In which professional competencies do you each want to develop greater strength?
+
+  *  Alexander E. - Focus, which with my curiosity does prove to be a struggle. I both love and hate wikipedia.
+  *  Emilio - Technical skills
+  *  Marco A. -  Collaboration
+  *  Ademola 0. - Growth Mindset and Leadership proficiency
+
+4. Knowing that every person in your team needs to understand all aspects of the project, how do you plan to approach the day-to-day work?
+
+* Everyday during stand up we will discuss the work we did on the previous day and make sure everyone knows what is happening.
+
+# Conflict Plan
+
+1. What will be your group’s process to resolve conflict, when it arises?
+
+* Open communication, if there is an issue between individuals, first we will have those individuals attempt to talk about the issue with moderator (one of the other team members), if that doesn’t work we will discuss as a group to approach a resolution, if we still can’t find a solution we will involve the white team (Instructors)
 
 
-What are the key strengths of each person on the team?
+2. What will your team do if one person is taking over the project and not letting the other members contribute?
 
-Alexander E. - Public speaking & Curiosity
-Emilio - Public speech, presentation, communications.
-Marco A. - Coding experience, team workflow
-Ademola Olatunbosun - Growth mindset ( trying to do whatever the team needed of me to get the job done)
-How can you best utilize these strengths in the execution of your project?
-
-Alexander E. - I can use my public speaking to help my team present their subjects effectively, I can use my curiosity to explore new tools and techniques to attack the target with.
-Emilio - Repetition and revision of content will lead to stellar outward presentation
-
-Marco Aliaga - I can contribute technical expertise, overview best coding practices to deliver readable and elegant code
-Ademola Olatunbosun - With growth mindset and Leadership skills, I can help the team get the job done and we all can grow as a team.
-In which professional competencies do you each want to develop greater strength?
-
-Alexander E. - Focus, which with my curiosity does prove to be a struggle. I both love and hate wikipedia.
-Emilio - Technical skills
-
-Marco A. -  Collaboration
-Ademola 0. - Growth Mindset and Leadership proficiency
-Knowing that every person in your team needs to understand all aspects of the project, how do you plan to approach the day-to-day work?
-
-Everyday during stand up we will discuss the work we did on the previous day and make sure everyone knows what is happening.
+* The rest of the team will sit them down and have a kind of intervention, first we will find out why that individual feels the need to do the whole project themselves, then we will explain how their actions are affecting us using i feel statements. If this does not mitigate the issue we will pull in the white team (instructors) to help facilitate.
 
 
-Conflict Plan
+3. How will you approach each other and the challenges of the project knowing that it is impossible for all members to be at the exact same place in understanding and skill level?
 
-What will be your group’s process to resolve conflict, when it arises?
-
-Open communication, if there is an issue between individuals, first we will have those individuals attempt to talk about the issue with moderator (one of the other team members), if that doesn’t work we will discuss as a group to approach a resolution, if we still can’t find a solution we will involve the white team (Instructors)
+* Between our standups, open communication and understanding that we are all strong at different things we can approach each other with respect and utilize each others strengths to achieve our goal of Total World Domination.
 
 
-What will your team do if one person is taking over the project and not letting the other members contribute?
+4. How will you raise concerns to members who are not adequately contributing?
 
-The rest of the team will sit them down and have a kind of intervention, first we will find out why that individual feels the need to do the whole project themselves, then we will explain how their actions are affecting us using i feel statements. If this does not mitigate the issue we will pull in the white team (instructors) to help facilitate.
+* As a team we can all agree to approach the issue in a mature and compassionate manner and come up with a plan of action to make sure everyone is contributing equally.
 
+5. How and when will you escalate the conflict if your resolution attempts are unsuccessful?
 
-How will you approach each other and the challenges of the project knowing that it is impossible for all members to be at the exact same place in understanding and skill level?
-Between our standups, open communication and understanding that we are all strong at different things we can approach each other with respect and utilize each others strengths to achieve our goal of Total World Domination.
-
-
-How will you raise concerns to members who are not adequately contributing?
-
-As a team we can all agree to approach the issue in a mature and compassionate manner and come up with a plan of action to make sure everyone is contributing equally.
+* When resolution can’t be reached internally we will reach out to the instructors and explain the situation, how we try to fix it internally and the reason we are escalating it. 
 
 
-How and when will you escalate the conflict if your resolution attempts are unsuccessful?
-
-When resolution can’t be reached internally we will reach out to the instructors and explain the situation, how we try to fix it internally and the reason we are escalating it. 
-
-
-Communication Plan
+## Communication Plan
 
 
 What hours will you be available to communicate?
