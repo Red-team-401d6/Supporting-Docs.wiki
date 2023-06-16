@@ -35,91 +35,92 @@
 
 ## Conflict Plan
 
-1. What will be your group’s process to resolve conflict, when it arises?
+* What will be your group’s process to resolve conflict, when it arises?
 
-* Open communication, if there is an issue between individuals, first we will have those individuals attempt to talk about the problem with the moderator (one of the other team members), if that doesn’t work we will discuss it as a group to approach a resolution, if we still can’t find a solution we will involve the white team (Instructors).
+  * Open communication, if there is an issue between individuals, first we will have those individuals attempt to talk about the problem with the moderator (one of the other team members), if that doesn’t work we will discuss it as a group to approach a resolution, if we still can’t find a solution we will involve the white team (Instructors).
 
-2. What will your team do if one person is taking over the project and not letting the other members contribute?
+* What will your team do if one person is taking over the project and not letting the other members contribute?
 
-* The rest of the team will sit them down and have a kind of intervention, first we will find out why that individual feels the need to do the whole project themselves, then we will explain how their actions are affecting us using I feel statements. If this does not mitigate the issue we will pull in the white team (instructors) to help facilitate.
+  * The rest of the team will sit them down and have a kind of intervention, first we will find out why that individual feels the need to do the whole project themselves, then we will explain how their actions are affecting us using I feel statements. If this does not mitigate the issue we will pull in the white team (instructors) to help facilitate.
 
 
-3. How will you approach each other and the challenges of the project knowing that it is impossible for all members to be at the exact same place in understanding and skill level?
+* How will you approach each other and the challenges of the project knowing that it is impossible for all members to be at the exact same place in understanding and skill level?
 
-* Between our standups, open communication, and understanding that we are all strong at different things we can approach each other with respect and utilize each other's strengths to achieve our goal of Total World Domination.
+  * Between our standups, open communication, and understanding that we are all strong at different things we can approach each other with respect and utilize each other's strengths to achieve our goal of Total World Domination.
 
-4. How will you raise concerns to members who are not adequately contributing?
+* How will you raise concerns to members who are not adequately contributing?
 
-* As a team we can all agree to approach the issue in a mature and compassionate manner and come up with a plan of action to make sure everyone is contributing equally.
+  * As a team we can all agree to approach the issue in a mature and compassionate manner and come up with a plan of action to make sure everyone is contributing equally.
 
-5. How and when will you escalate the conflict if your resolution attempts are unsuccessful?
+* How and when will you escalate the conflict if your resolution attempts are unsuccessful?
 
-* When a resolution can’t be reached internally we will reach out to the instructors and explain the situation, how we try to fix it internally, and the reason we are escalating it. 
+  * When a resolution can’t be reached internally we will reach out to the instructors and explain the situation, how we try to fix it internally, and the reason we are escalating it. 
 
 
 ## Communication Plan
 
 
-1. What hours will you be available to communicate?
+* What hours will you be available to communicate?
 
-* Marco A.  9AM - 9PM CST
-* Emilio C. 9AM -7PM PST
-* Alexander E. 7:15 AM - 7 PM
-* Ademola O. 9AM - 7PM PST
+  * Marco A.  9AM - 9PM CST
+  * Emilio C. 9AM -7PM PST
+  * Alexander E. 7:15 AM - 7 PM
+  * Ademola O. 9AM - 7PM PST
 
-2. What platforms will you use to communicate (ie. Slack, Discord …)?
+* What platforms will you use to communicate (ie. Slack, Discord …)?
 
-* Trello
-* Slack
-* Remo
+  * Trello
+  * Slack
+  * Remo
 
-3. How often will you take breaks?
+* How often will you take breaks?
 
-* Once an hour we take a 15-minute break and at lunchtime, we will take a 1-hour break 
+  * Once an hour we take a 15-minute break and at lunchtime, we will take a 1-hour break 
 
-4. What is your plan if you start to fall behind?
+* What is your plan if you start to fall behind?
 
-* If we fall behind we can rely on the team to get caught up as much as possible, also we will put in extra hours if necessary.
+  * If we fall behind we can rely on the team to get caught up as much as possible, also we will put in extra hours if necessary.
 
-5. How will you communicate after hours and on the weekend?
+* How will you communicate after hours and on the weekend?
 
-* We will use Slack, we all have it installed on our phones.
+  * We will use Slack, we all have it installed on our phones.
 
-6. What is your strategy for ensuring everyone’s voice is heard?
-* The team agrees to listen to all members' ideas, opinions, and concerns. 
+* What is your strategy for ensuring everyone’s voice is heard?
 
-7. How will you ensure that you are creating a safe environment where everyone feels comfortable speaking up?
+  * The team agrees to listen to all members' ideas, opinions, and concerns. 
 
-* If any team members feel uncomfortable or not safe, they should know that we are all here to stand for each other and create a safe work environment.
+* How will you ensure that you are creating a safe environment where everyone feels comfortable speaking up?
+
+  * If any team members feel uncomfortable or not safe, they should know that we are all here to stand for each other and create a safe work environment.
 
 ## Work Plan
 
-1. How will you identify tasks, assign tasks, know when they are complete, and manage work in general?
+* How will you identify tasks, assign tasks, know when they are complete, and manage work in general?
 
-* Through a combination of open communication to determine who wants to attack which target, the person who attacks a target would be responsible for the report of the specific attack.
+  * Through a combination of open communication to determine who wants to attack which target, the person who attacks a target would be responsible for the report of the specific attack.
 
-2. What project management tool will be used?
+* What project management tool will be used?
 
-* We will be using a Trello board to manage our project.
+  * We will be using a Trello board to manage our project.
 
 ## Git Process
 
-1. What components of your project will be recorded in a Google Doc?
+* What components of your project will be recorded in a Google Doc?
 
-* All documentation and supporting documents will be stored in a Google Drive team folder.
+  * All documentation and supporting documents will be stored in a Google Drive team folder.
 
-2. What components of your project will live on GitHub?
+* What components of your project will live on GitHub?
 
-* All deliverables, presentation video, team member information, and other documentation to support our project.
+  * All deliverables, presentation video, team member information, and other documentation to support our project.
 
-3. How will you structure the GitHub organization and the repos inside of it?
+* How will you structure the GitHub organization and the repos inside of it?
 
-* Our GitHub organization will be organized to be accessible, easy to read, and as friendly as possible for possible employers.
+  * Our GitHub organization will be organized to be accessible, easy to read, and as friendly as possible for possible employers.
 
-4. How will you share the organization and the repositories with your teammates?
+* How will you share the organization and the repositories with your teammates?
 
-* All team members have owner access to the GitHub organization. Any addition to the organization should be agreed upon by the team before adding any content.
+  * All team members have owner access to the GitHub organization. Any addition to the organization should be agreed upon by the team before adding any content.
 
-5. What is your Git flow? How will you commit your work to GitHub?
+* What is your Git flow? How will you commit your work to GitHub?
 
-* As deliverables and other project milestones get completed they will get added to the GitHub Organization.
+  * As deliverables and other project milestones get completed they will get added to the GitHub Organization.
