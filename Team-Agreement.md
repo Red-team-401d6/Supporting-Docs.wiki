@@ -33,7 +33,7 @@
 
 * Everyday during stand up we will discuss the work we did on the previous day and make sure everyone knows what is happening.
 
-# Conflict Plan
+## Conflict Plan
 
 1. What will be your group’s process to resolve conflict, when it arises?
 
