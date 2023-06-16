@@ -4,7 +4,7 @@
 * Jesus Christian Emilio Vasquez-Ceja
 * Alexander Echols
 
-## Cooperation Plan
+### Cooperation Plan
 
 * Each member responds to the following questions:
 
