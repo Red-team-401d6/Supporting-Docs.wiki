@@ -6,7 +6,7 @@
 
 ## Cooperation Plan
 
-** Each member responds to the following questions **
+**Each member responds to the following questions**
 
 1. What are the key strengths of each person on the team?
 
