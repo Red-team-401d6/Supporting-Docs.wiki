@@ -8,30 +8,30 @@
 
 **Each member responds to the following questions**
 
-1. What are the key strengths of each person on the team?
+* What are the key strengths of each person on the team?
 
   *  Alexander E. - Public Speaking & Curiosity
   *  Emilio C. - Public speech, presentation, communications.
   *  Marco A. - Coding experience, team workflow
   *  Ademola O. - Growth mindset ( trying to do whatever the team needed of me to get the job done)
 
-2. How can you best utilize these strengths in the execution of your project?
+* How can you best utilize these strengths in the execution of your project?
 
   *  Alexander E. - I can use my public speaking to help my team present their subjects effectively, I can use my curiosity to explore new tools and techniques to attack the target with.
   *  Emilio C. - Repetition and revision of content will lead to a stellar outward presentation
   *  Marco A. - I can contribute technical expertise, overview best coding practices to deliver readable and elegant code
   *  Ademola O. - With a growth mindset and Leadership skills, I can help the team get the job done and we all can grow as a team.
 
-3. In which professional competencies do you each want to develop greater strength?
+* In which professional competencies do you each want to develop greater strength?
 
-  *  Alexander E. - Focus, which with my curiosity does prove to be a struggle. I both love and hate Wikipedia.
-  *  Emilio C. - Technical skills
-  *  Marco A. -  Collaboration
-  *  Ademola 0. - Growth Mindset and Leadership proficiency
+  * Alexander E. - Focus, which with my curiosity does prove to be a struggle. I both love and hate Wikipedia.
+  * Emilio C. - Technical skills
+  * Marco A. -  Collaboration
+  * Ademola 0. - Growth Mindset and Leadership proficiency
 
-4. Knowing that every person in your team needs to understand all aspects of the project, how do you plan to approach the day-to-day work?
+* Knowing that every person in your team needs to understand all aspects of the project, how do you plan to approach the day-to-day work?
 
-* Everyday during stand up we will discuss the work we did on the previous day and make sure everyone knows what is happening.
+  * Everyday during stand up we will discuss the work we did on the previous day and make sure everyone knows what is happening.
 
 ## Conflict Plan
 
