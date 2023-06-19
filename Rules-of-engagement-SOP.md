@@ -52,8 +52,8 @@ After the exercise, the red team should compile and present a detailed report of
 The organization's leadership, security team, and other relevant stakeholders should review the red team's findings. Appropriate steps should then be taken to address identified vulnerabilities and improve the overall security posture.
 
 ## References:
-So, You Want to Write an SOP?
-37 Best Standard Operating Procedure (SOP) Templates
+* So, You Want to Write an SOP?
+* 37 Best Standard Operating Procedure (SOP) Templates
 
 ## Definitions:
 * Policy: Broad, overarching guidance that outlines the "why" behind specific procedures or processes.
