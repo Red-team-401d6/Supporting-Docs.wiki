@@ -1,4 +1,4 @@
-# Red Teaming Exercise SOP
+# Red Teaming Exercise
 
 ## Introduction
 Red Teaming refers to the testing of the security deployment’s performance to assess is preparedness, vulnerabilities and limitations. Only those tasked with executing the test, together with
